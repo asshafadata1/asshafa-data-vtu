@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ha">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ASSHAFA DATA & VTU</title>
+<style>
+:root{--p:#6427b8;--pd:#42127f;--bg:#f6f2fc;--ink:#241b31;--muted:#756b80;--white:#fff;--line:#e9e1f2}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px Arial,sans-serif}
+header{background:linear-gradient(120deg,var(--pd),var(--p));color:white;padding:18px 5%;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.brand{font-weight:800;font-size:20px;letter-spacing:.3px}.tag{font-size:12px;opacity:.85;margin-top:4px}
+nav{display:flex;gap:8px;flex-wrap:wrap}button{border:0;border-radius:10px;padding:11px 15px;font-weight:700;cursor:pointer}
+nav button{background:#ffffff20;color:white}nav button.active{background:white;color:var(--pd)}
+main{max-width:1100px;margin:28px auto;padding:0 18px}.hero{background:linear-gradient(120deg,#fff,#f0e6ff);border:1px solid var(--line);border-radius:22px;padding:28px;display:grid;grid-template-columns:1.4fr 1fr;gap:20px;align-items:center}
+h1{font-size:clamp(26px,4vw,40px);margin:0 0 10px;color:var(--pd)}p{line-height:1.55}.muted{color:var(--muted)}
+.primary{background:var(--p);color:white}.secondary{background:#eee4fa;color:var(--pd)}.hero-card{background:white;border:1px solid var(--line);padding:20px;border-radius:18px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:20px 0}.tile,.panel{background:white;border:1px solid var(--line);border-radius:16px;padding:18px}.tile .ico{font-size:26px}.tile b{display:block;margin-top:8px}.section-title{margin:28px 0 12px;color:var(--pd)}
+.panel{max-width:620px;margin:18px auto}.panel h2{margin-top:0;color:var(--pd)}label{display:block;font-weight:700;margin:13px 0 6px}input,select{width:100%;padding:13px;border:1px solid #d9cce8;border-radius:10px;font-size:15px;background:white}form button{margin-top:16px;width:100%}
+.notice{background:#fff7df;border:1px solid #f0dca5;border-radius:12px;padding:12px;color:#6e5312;font-size:13px}
+.balance{font-size:30px;font-weight:800;color:var(--pd)}.hidden{display:none}.foot{text-align:center;color:var(--muted);font-size:12px;padding:28px}
+@media(max-width:720px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}header{align-items:flex-start}nav{width:100%}nav button{flex:1}}
+</style></head>
+<body>
+<header><div><div class="brand">ASSHAFA DATA & VTU</div><div class="tag">Your Trusted Data Plug</div></div>
+<nav><button class="active" data-page="home">Gida</button><button data-page="register">Rajista</button><button data-page="login">Shiga</button><button data-page="services">Ayyuka</button></nav></header>
+<main>
+<section id="home">
+<div class="hero"><div><h1>Sayi Data cikin sauƙi.</h1><p>ASSHAFA DATA & VTU na haɗa maka ayyukan data, airtime da sauran biyan kuɗaɗe a wuri guda.</p><button class="primary" onclick="show('register')">Buɗe Asusun Agent</button> <button class="secondary" onclick="show('services')">Duba Ayyuka</button></div>
+<div class="hero-card"><b>ASSHAFA DATA & VTU</b><p class="muted">Rajista kyauta • Agent dashboard • Wallet • Tarihin ciniki</p><div class="notice">Wannan samfurin gwaji ne. Ba a kunna biyan kuɗi ko sayar da data na gaske ba tukuna.</div></div></div>
+<h2 class="section-title">Ayyukanmu</h2><div class="grid">
+<div class="tile"><div class="ico">📶</div><b>Data Bundle</b><span class="muted">MTN, Airtel, Glo, 9mobile</span></div>
+<div class="tile"><div class="ico">📱</div><b>Airtime</b><span class="muted">Sayi katin waya</span></div>
+<div class="tile"><div class="ico">💡</div><b>Wutar Lantarki</b><span class="muted">Biyan wuta</span></div>
+<div class="tile"><div class="ico">📺</div><b>Cable TV</b><span class="muted">Biyan subscription</span></div></div>
+<h2 class="section-title">Me ya sa ASSHAFA?</h2><div class="grid"><div class="tile">🔐 <b>Tsaro</b><span class="muted">Tsarin kariyar asusu</span></div><div class="tile">💳 <b>Wallet</b><span class="muted">NGN da USD</span></div><div class="tile">🤝 <b>Agent</b><span class="muted">Farashin Agent</span></div><div class="tile">🧾 <b>Rikodi</b><span class="muted">Tarihin ciniki</span></div></div>
+</section>
+<section id="register" class="hidden panel"><h2>Buɗe Asusun Agent</h2><p class="muted">Cika bayananka domin fara rajista.</p><form onsubmit="demo(event,'An karɓi bayanan gwaji. Ba a aika OTP na gaske ba.')">
+<label>Cikakken suna</label><input required placeholder="Misali: Ali Musa">
+<label>Username</label><input required placeholder="Zaɓi username">
+<label>Email ko lambar waya</label><input required placeholder="Email ko 080...">
+<label>Password</label><input type="password" required minlength="8" placeholder="Aƙalla haruffa 8">
+<label>Tabbatar da password</label><input type="password" required minlength="8" placeholder="Sake rubuta password">
+<label>PIN na ciniki (lambobi 6)</label><input type="password" inputmode="numeric" pattern="[0-9]{6}" required placeholder="••••••">
+<label>Tabbatar da PIN</label><input type="password" inputmode="numeric" pattern="[0-9]{6}" required placeholder="••••••">
+<label>Referral code (idan kana da shi)</label><input placeholder="Ba dole ba">
+<button class="primary">Ci gaba da rajista</button></form></section>
+<section id="login" class="hidden panel"><h2>Shiga Asusunka</h2><form onsubmit="demo(event,'Wannan demo ne kawai. Haɗa backend kafin login na gaske.')"><label>Email ko waya</label><input required placeholder="Email ko lambar waya"><label>Password</label><input type="password" required placeholder="Password"><button class="primary">Shiga</button></form><p class="muted">Ka manta password? Za a ƙara hanyar dawo da asusu a backend.</p></section>
+<section id="services" class="hidden"><h2 class="section-title">Ayyukan ASSHAFA</h2><div class="grid"><div class="tile">📶 <b>Siyan Data</b><p class="muted">Zaɓi network da tsarin data.</p></div><div class="tile">📱 <b>Siyan Airtime</b><p class="muted">MTN, Airtel, Glo, 9mobile.</p></div><div class="tile">💡 <b>Biyan Wuta</b><p class="muted">Biyan kuɗin lantarki.</p></div><div class="tile">📺 <b>Cable TV</b><p class="muted">Sabunta subscription.</p></div></div>
+<div class="panel"><h2>Samfurin Wallet</h2><div class="muted">NGN Wallet</div><div class="balance">₦0.00</div><div class="muted">USD Wallet</div><div class="balance">$0.00</div><p class="notice">Ma'aunin nan na misali ne kawai; ba a haɗa shi da kuɗin asusu ba.</p></div></section>
+<div class="foot">© ASSHAFA DATA & VTU • Your Trusted Data Plug</div>
+</main>
+<script>
+function show(id){document.querySelectorAll('main section').forEach(s=>s.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));window.scrollTo(0,0)}
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>show(b.dataset.page)));
+function demo(e,msg){e.preventDefault();alert(msg)}
+</script></body></html>
